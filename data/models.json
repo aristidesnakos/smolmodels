@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-04T06:58:33.506Z",
+    "scraped_at": "2026-12-05T06:54:54.820Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 468,
+    "total_models": 472,
     "filtered_count": 47,
     "max_params_filter": 15
   },
@@ -64,41 +64,18 @@
       "tool_calling": false,
       "tool_score": null,
       "ifeval_score": null,
-      "context_length": 8192,
+      "context_length": 4096,
       "quantized_ram_gb": 8.3,
       "reasoning": false,
       "multimodal": false,
       "license": "",
       "pricing": {
-        "prompt": 3e-7,
-        "completion": 5e-7
+        "prompt": 8e-8,
+        "completion": 1.1e-7
       },
       "office_grade": false,
       "hugging_face_id": "Gryphe/MythoMax-L2-13b",
       "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge"
-    },
-    {
-      "id": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "provider": "undi95",
-      "active_params_b": 13,
-      "total_params_b": 13,
-      "tier": "strong",
-      "tool_calling": false,
-      "tool_score": null,
-      "ifeval_score": null,
-      "context_length": 6144,
-      "quantized_ram_gb": 8.3,
-      "reasoning": false,
-      "multimodal": false,
-      "license": "",
-      "pricing": {
-        "prompt": 3e-7,
-        "completion": 5e-7
-      },
-      "office_grade": false,
-      "hugging_face_id": "Undi95/ReMM-SLERP-L2-13B",
-      "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge"
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -691,8 +668,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 9e-8,
-        "completion": 3e-7
+        "prompt": 6.75e-8,
+        "completion": 2.25e-7
       },
       "office_grade": false,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
@@ -967,12 +944,35 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 1.2e-7,
-        "completion": 9e-7
+        "prompt": 1.14e-7,
+        "completion": 8.56e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.6-35B-A3B",
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated..."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "provider": "qwen",
+      "active_params_b": 3,
+      "total_params_b": 3,
+      "tier": "basic",
+      "tool_calling": true,
+      "tool_score": null,
+      "ifeval_score": null,
+      "context_length": 1048576,
+      "quantized_ram_gb": 2.3,
+      "reasoning": false,
+      "multimodal": true,
+      "license": "",
+      "pricing": {
+        "prompt": 6e-8,
+        "completion": 3.6e-7
+      },
+      "office_grade": false,
+      "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
     },
     {
       "id": "tencent/hy-mt2-30b-a3b",
