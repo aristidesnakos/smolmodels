@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-06T06:54:09.789Z",
+    "scraped_at": "2026-12-07T07:15:08.441Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
     "total_models": 464,
@@ -668,8 +668,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 6.75e-8,
-        "completion": 2.25e-7
+        "prompt": 9e-8,
+        "completion": 3e-7
       },
       "office_grade": false,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
