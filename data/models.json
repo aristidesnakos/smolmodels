@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-07T07:15:08.441Z",
+    "scraped_at": "2026-12-08T06:59:46.605Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 464,
-    "filtered_count": 47,
+    "total_models": 471,
+    "filtered_count": 49,
     "max_params_filter": 15
   },
   "models": [
@@ -277,8 +277,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 8.5e-8,
-        "completion": 1.25e-7
+        "prompt": 8.3e-8,
+        "completion": 1.22e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.5-9B",
@@ -455,7 +455,7 @@
       "tool_calling": true,
       "tool_score": null,
       "ifeval_score": null,
-      "context_length": 256000,
+      "context_length": 131072,
       "quantized_ram_gb": 5.3,
       "reasoning": false,
       "multimodal": true,
@@ -645,8 +645,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 5e-8,
-        "completion": 1e-7
+        "prompt": 4e-8,
+        "completion": 5e-8
       },
       "office_grade": false,
       "hugging_face_id": "google/gemma-3-4b-it",
@@ -668,8 +668,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 9e-8,
-        "completion": 3e-7
+        "prompt": 4.455e-8,
+        "completion": 1.6335e-7
       },
       "office_grade": false,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
@@ -693,6 +693,29 @@
       "pricing": {
         "prompt": 0,
         "completion": 0
+      },
+      "office_grade": false,
+      "hugging_face_id": "google/gemma-4-26B-A4B-it",
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "provider": "google",
+      "active_params_b": 4,
+      "total_params_b": 4,
+      "tier": "capable",
+      "tool_calling": true,
+      "tool_score": null,
+      "ifeval_score": null,
+      "context_length": 262144,
+      "quantized_ram_gb": 2.9,
+      "reasoning": false,
+      "multimodal": true,
+      "license": "",
+      "pricing": {
+        "prompt": 4.5e-8,
+        "completion": 1.65e-7
       },
       "office_grade": false,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
@@ -944,8 +967,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 1.2e-7,
-        "completion": 9e-7
+        "prompt": 1.11e-7,
+        "completion": 8.35e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.6-35B-A3B",
@@ -969,6 +992,29 @@
       "pricing": {
         "prompt": 6e-8,
         "completion": 3.6e-7
+      },
+      "office_grade": false,
+      "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "provider": "qwen",
+      "active_params_b": 3,
+      "total_params_b": 3,
+      "tier": "basic",
+      "tool_calling": true,
+      "tool_score": null,
+      "ifeval_score": null,
+      "context_length": 1048576,
+      "quantized_ram_gb": 2.3,
+      "reasoning": false,
+      "multimodal": true,
+      "license": "",
+      "pricing": {
+        "prompt": 3.9e-8,
+        "completion": 2.9e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen4-35B-A3B",
