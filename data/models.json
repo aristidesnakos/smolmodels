@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-09T07:30:01.877Z",
+    "scraped_at": "2026-12-10T07:35:01.604Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 476,
+    "total_models": 474,
     "filtered_count": 49,
     "max_params_filter": 15
   },
@@ -967,7 +967,7 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 1e-7,
+        "prompt": 1.2e-7,
         "completion": 9e-7
       },
       "office_grade": false,
@@ -990,8 +990,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 6e-8,
-        "completion": 3.6e-7
+        "prompt": 2.4e-8,
+        "completion": 1.44e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen4-35B-A3B",
