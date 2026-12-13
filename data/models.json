@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-12T07:11:14.732Z",
+    "scraped_at": "2026-12-13T07:43:33.009Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
     "total_models": 466,
@@ -1013,8 +1013,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 3.9e-8,
-        "completion": 2.9e-7
+        "prompt": 2.9e-8,
+        "completion": 1.75e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen4-35B-A3B",
