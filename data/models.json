@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-19T06:29:57.135Z",
+    "scraped_at": "2026-12-20T06:33:39.665Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 477,
-    "filtered_count": 49,
+    "total_models": 479,
+    "filtered_count": 50,
     "max_params_filter": 15
   },
   "models": [
@@ -277,8 +277,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 8.5e-8,
-        "completion": 1.25e-7
+        "prompt": 6e-8,
+        "completion": 8.8e-8
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.5-9B",
@@ -944,8 +944,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 6.5e-8,
-        "completion": 7.5e-7
+        "prompt": 1.5e-7,
+        "completion": 0.000001
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.5-35B-A3B",
@@ -967,8 +967,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 1.11e-7,
-        "completion": 8.35e-7
+        "prompt": 1.17e-7,
+        "completion": 8.78e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.6-35B-A3B",
@@ -992,6 +992,29 @@
       "pricing": {
         "prompt": 2e-8,
         "completion": 1.5e-7
+      },
+      "office_grade": false,
+      "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "provider": "qwen",
+      "active_params_b": 3,
+      "total_params_b": 3,
+      "tier": "basic",
+      "tool_calling": true,
+      "tool_score": null,
+      "ifeval_score": null,
+      "context_length": 1048576,
+      "quantized_ram_gb": 2.3,
+      "reasoning": false,
+      "multimodal": true,
+      "license": "",
+      "pricing": {
+        "prompt": 3e-8,
+        "completion": 1.8e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen4-35B-A3B",
