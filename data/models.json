@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-20T06:33:39.665Z",
+    "scraped_at": "2026-12-21T06:59:02.173Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 479,
+    "total_models": 480,
     "filtered_count": 50,
     "max_params_filter": 15
   },
@@ -277,8 +277,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 6e-8,
-        "completion": 8.8e-8
+        "prompt": 8.5e-8,
+        "completion": 1.25e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.5-9B",
@@ -668,8 +668,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 5.625e-8,
-        "completion": 1.6875e-7
+        "prompt": 7.5e-8,
+        "completion": 2.25e-7
       },
       "office_grade": false,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
@@ -944,8 +944,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 1.5e-7,
-        "completion": 0.000001
+        "prompt": 6.5e-8,
+        "completion": 7.5e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.5-35B-A3B",
@@ -967,8 +967,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 1.17e-7,
-        "completion": 8.78e-7
+        "prompt": 1.2e-7,
+        "completion": 9e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3.6-35B-A3B",
