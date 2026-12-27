@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-26T06:33:48.319Z",
+    "scraped_at": "2026-12-27T06:34:23.388Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 491,
-    "filtered_count": 49,
+    "total_models": 496,
+    "filtered_count": 51,
     "max_params_filter": 15
   },
   "models": [
@@ -829,8 +829,31 @@
       "multimodal": false,
       "license": "",
       "pricing": {
-        "prompt": 1e-7,
+        "prompt": 9e-8,
         "completion": 3e-7
+      },
+      "office_grade": false,
+      "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and..."
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "provider": "qwen",
+      "active_params_b": 3,
+      "total_params_b": 3,
+      "tier": "basic",
+      "tool_calling": true,
+      "tool_score": null,
+      "ifeval_score": null,
+      "context_length": 262144,
+      "quantized_ram_gb": 2.3,
+      "reasoning": false,
+      "multimodal": false,
+      "license": "",
+      "pricing": {
+        "prompt": 1e-7,
+        "completion": 3.2e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
@@ -900,6 +923,29 @@
       "pricing": {
         "prompt": 1.5e-7,
         "completion": 6e-7
+      },
+      "office_grade": false,
+      "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception..."
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "provider": "qwen",
+      "active_params_b": 3,
+      "total_params_b": 3,
+      "tier": "basic",
+      "tool_calling": true,
+      "tool_score": null,
+      "ifeval_score": null,
+      "context_length": 262144,
+      "quantized_ram_gb": 2.3,
+      "reasoning": false,
+      "multimodal": true,
+      "license": "",
+      "pricing": {
+        "prompt": 1.7e-7,
+        "completion": 6.5e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
