@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-28T06:59:41.843Z",
+    "scraped_at": "2026-12-29T07:02:05.518Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 496,
+    "total_models": 491,
     "filtered_count": 51,
     "max_params_filter": 15
   },
@@ -875,8 +875,8 @@
       "multimodal": false,
       "license": "",
       "pricing": {
-        "prompt": 1.5e-7,
-        "completion": 6e-7
+        "prompt": 7e-8,
+        "completion": 2.8e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
@@ -1013,8 +1013,8 @@
       "multimodal": true,
       "license": "",
       "pricing": {
-        "prompt": 6e-8,
-        "completion": 3.6e-7
+        "prompt": 2e-8,
+        "completion": 1.5e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen4-35B-A3B",
