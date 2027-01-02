@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2027-01-01T06:52:42.854Z",
+    "scraped_at": "2027-01-02T06:33:01.542Z",
     "version": "1.0",
     "scraper_version": "0.1.0",
-    "total_models": 489,
+    "total_models": 491,
     "filtered_count": 51,
     "max_params_filter": 15
   },
@@ -875,8 +875,8 @@
       "multimodal": false,
       "license": "",
       "pricing": {
-        "prompt": 7e-8,
-        "completion": 2.8e-7
+        "prompt": 1.5e-7,
+        "completion": 6e-7
       },
       "office_grade": false,
       "hugging_face_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
